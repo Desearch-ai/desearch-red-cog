@@ -1,0 +1,12 @@
+{
+  "author": ["Desearch"],
+  "short": "Run a web search and open the sources.",
+  "description": "Lets a bot owner run a Desearch Search query and receive up to five source titles and links in Discord.",
+  "install_msg": "Set DESEARCH_API_KEY on the Red host, load desearchsearch, then run [p]desearch <query> as a bot owner.",
+  "end_user_data_statement": "When a bot owner runs the search command, the cog sends the query text and the operator's API key to Desearch over HTTPS. It posts source titles and links in the same Discord channel and stores no query or result history of its own.",
+  "min_bot_version": "3.5.24",
+  "max_bot_version": "3.5.24",
+  "min_python_version": [3, 8, 1],
+  "tags": ["search", "web"],
+  "type": "COG"
+}
